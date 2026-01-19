@@ -1,6 +1,6 @@
 from setuptools import setup, find_packages
 setup(
-    name="digital_janitor",
+    name="digital_janitor_abhushan",
     version="0.1",
     packages=find_packages(),
     author="Abhushan",
